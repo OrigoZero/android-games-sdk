@@ -106,7 +106,7 @@ public class GameControllerManager {
         // Initialize a listener for integrated sensors, defaulting to off at startup
         integratedListener = new GameControllerListener(this, null,
                 integratedDeviceFlags, false);
-        printControllerInfo = true; //appPrintControllerInfo;
+        printControllerInfo = appPrintControllerInfo;
         keyboardDeviceIds = new ArrayList<Integer>(MAX_GAMECONTROLLERS);
         mouseDeviceIds = new ArrayList<Integer>(MAX_GAMECONTROLLERS);
         pendingControllerDeviceIds = new ArrayList<Integer>(MAX_GAMECONTROLLERS);
